@@ -1,6 +1,11 @@
 # User config
 clock_config.json
 
+# Environment
+.env
+.env.local
+.env.*.local
+
 # Python
 __pycache__/
 *.py[cod]

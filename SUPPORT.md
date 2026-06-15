@@ -7,7 +7,7 @@
 
 ## Troubleshooting
 
-See the [README](README.md#troubleshooting) for common issues.
+See the [README](README.md) for setup instructions and the [docs](docs/) for architecture details.
 
 ## Known limitations
 
