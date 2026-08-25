@@ -9,9 +9,13 @@ This is a local desktop widget with no network features. Security concerns are l
 
 ## Reporting
 
-If you discover a security issue, please email **sparshsam@gmail.com** instead of
-opening a public issue. Do not report security vulnerabilities through public
-GitHub issues.
+If you discover a security issue, please report it privately — do not open a public issue.
+
+Preferred path: GitHub's private vulnerability reporting (Security tab → **Report a vulnerability**).
+
+Alternative: email **sparshsam@gmail.com** directly.
+
+Include: a clear description of the issue, reproduction steps, your operating system, and the expected impact.
 
 ## Supported versions
 
